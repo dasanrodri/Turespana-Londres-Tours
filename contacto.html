@@ -1,6 +1,7 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
+    <!-- Configuración básica, codificación de caracteres y enlace a la hoja de estilos CSS -->
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Reservar Tour y Contacto | Turespaña Tours Londres</title>
@@ -8,6 +9,9 @@
 </head>
 <body>
 
+    <!-- ========================================================= -->
+    <!-- CABECERA Y MENÚ DE NAVEGACIÓN PRINCIPAL                   -->
+    <!-- ========================================================= -->
     <header>
         <div class="logo">Turespaña <span>Londres Tours</span></div>
         <nav>
@@ -20,28 +24,36 @@
         </nav>
     </header>
 
+    <!-- ========================================================= -->
+    <!-- CONTENIDO PRINCIPAL: FORMULARIO DE RESERVA Y CONTACTO     -->
+    <!-- ========================================================= -->
     <main>
+        <!-- Título e instrucciones de la página de reservas -->
         <h2 class="titulo-seccion">Reserva tu Tour o Contáctanos</h2>
         <p style="margin-bottom: 1.5rem;">Rellena el siguiente formulario para solicitar tu plaza o pedir información. Recibirás confirmación directa en tu correo.</p>
 
+        <!-- Contenedor del formulario conectado mediante FormSubmit -->
         <section class="formulario-caja">
-            <!-- SUSTITUYE TU_CORREO@gmail.com POR TU DIRECCIÓN DE EMAIL REAL -->
+            <!-- Envío directo de solicitudes al correo electrónico del proyecto -->
             <form action="https://formsubmit.co/da.sanrodri@alum.uca.es" method="POST">
                 
-                <!-- Configuración opcional de FormSubmit para evitar spam y poner asunto -->
+                <!-- Campos ocultos de configuración del envío (asunto y filtro antispam) -->
                 <input type="hidden" name="_subject" value="Nueva reserva desde Turespaña Londres Tours">
                 <input type="hidden" name="_captcha" value="false">
 
+                <!-- Campo 1: Nombre y apellidos del cliente -->
                 <div class="grupo-form">
                     <label for="nombre">Nombre completo:</label>
                     <input type="text" id="nombre" name="Nombre" required placeholder="Ej. Ana García">
                 </div>
 
+                <!-- Campo 2: Correo electrónico de contacto -->
                 <div class="grupo-form">
                     <label for="email">Tu correo electrónico:</label>
                     <input type="email" id="email" name="Email" required placeholder="ejemplo@correo.com">
                 </div>
 
+                <!-- Campo 3: Desplegable con las rutas temáticas disponibles -->
                 <div class="grupo-form">
                     <label for="tour">Selecciona el Tour deseado:</label>
                     <select id="tour" name="Tour_Seleccionado" required>
@@ -53,21 +65,27 @@
                     </select>
                 </div>
 
+                <!-- Campo 4: Fecha deseada y número de asistentes -->
                 <div class="grupo-form">
                     <label for="fecha">Fecha preferida y número de personas:</label>
                     <input type="text" id="fecha" name="Fecha_y_Personas" required placeholder="Ej. 20 de mayo - 2 adultos">
                 </div>
 
+                <!-- Campo 5: Observaciones adicionales o alergias -->
                 <div class="grupo-form">
                     <label for="mensaje">Comentarios o necesidades especiales:</label>
                     <textarea id="mensaje" name="Mensaje" rows="4" placeholder="Alergias alimentarias, idioma preferido, dudas..."></textarea>
                 </div>
 
+                <!-- Botón de envío del formulario -->
                 <button type="submit" class="btn" style="width: 100%;">Enviar Solicitud de Reserva</button>
             </form>
         </section>
     </main>
 
+    <!-- ========================================================= -->
+    <!-- PIE DE PÁGINA (FOOTER)                                    -->
+    <!-- ========================================================= -->
     <footer>
         <p>&copy; 2026 Turespaña Tours Londres - Proyecto Académico | Oficina Española de Turismo en Londres</p>
     </footer>
