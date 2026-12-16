@@ -1,11 +1,62 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
-    <!-- Configuración básica de codificación, diseño adaptable y hoja de estilos -->
+    <!-- Configuración básica, codificación de caracteres y enlace a la hoja de estilos CSS -->
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Turespaña Tours Londres | Descubre España en el corazón de Reino Unido</title>
     <link rel="stylesheet" href="css/estilos.css">
+
+    <!-- Estilos específicos para el carrusel automático de fondo en la portada -->
+    <style>
+        .hero-carrusel {
+            position: relative;
+            overflow: hidden;
+            background: #111;
+        }
+        .hero-carrusel .carrusel-fondo {
+            position: absolute;
+            inset: 0;
+            z-index: 0;
+        }
+        .hero-carrusel .carrusel-fondo img {
+            position: absolute;
+            inset: 0;
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            opacity: 0;
+            animation: paseDiapositivas 30s infinite;
+        }
+        /* Retraso escalonado de 5 segundos para cada una de las 6 imágenes */
+        .hero-carrusel .carrusel-fondo img:nth-child(1) { animation-delay: 0s; }
+        .hero-carrusel .carrusel-fondo img:nth-child(2) { animation-delay: 5s; }
+        .hero-carrusel .carrusel-fondo img:nth-child(3) { animation-delay: 10s; }
+        .hero-carrusel .carrusel-fondo img:nth-child(4) { animation-delay: 15s; }
+        .hero-carrusel .carrusel-fondo img:nth-child(5) { animation-delay: 20s; }
+        .hero-carrusel .carrusel-fondo img:nth-child(6) { animation-delay: 25s; }
+
+        /* Capa oscura semitransparente para asegurar la legibilidad del texto fijo */
+        .hero-carrusel::after {
+            content: "";
+            position: absolute;
+            inset: 0;
+            background: rgba(15, 23, 42, 0.58);
+            z-index: 1;
+        }
+        /* Contenido fijo por encima del carrusel */
+        .hero-carrusel .hero-contenido {
+            position: relative;
+            z-index: 2;
+        }
+        @keyframes paseDiapositivas {
+            0%   { opacity: 0; transform: scale(1); }
+            4%   { opacity: 1; }
+            17%  { opacity: 1; }
+            21%  { opacity: 0; transform: scale(1.06); }
+            100% { opacity: 0; }
+        }
+    </style>
 </head>
 <body>
 
@@ -29,58 +80,75 @@
     <!-- ========================================================= -->
     <main>
 
-        <!-- Sección 1: Portada principal (Hero) con llamada a la acción -->
-        <section class="hero">
-            <h1>Vive la esencia de España sin salir de Londres</h1>
-            <p>Rutas guiadas oficiales por los rincones históricos, gastronómicos y culturales que unen Londres con España. Reserva tu plaza con guías expertos.</p>
-            <a href="tours.html" class="btn">Ver catálogo de tours</a>
+        <!-- Sección 1: Portada principal con carrusel automático de imágenes y texto fijo -->
+        <section class="hero hero-carrusel">
+            <div class="carrusel-fondo">
+                <img src="img/Gemini_Generated_Image_1157c23d307f982c%20(3).jpeg" alt="Ruta turística Turespaña Londres 1">
+                <img src="img/Gemini_Generated_Image_35df88e39c294221%20(1).jpeg" alt="Ruta turística Turespaña Londres 2">
+                <img src="img/Gemini_Generated_Image_35df88e39c294221%20(2).jpeg" alt="Ruta turística Turespaña Londres 3">
+                <img src="img/Gemini_Generated_Image_35df88e39c294221%20(3).jpeg" alt="Ruta turística Turespaña Londres 4">
+                <img src="img/Gemini_Generated_Image_cc071a97df63344e%20(1).jpeg" alt="Ruta turística Turespaña Londres 5">
+                <img src="img/Gemini_Generated_Image_cc071a97df63344e.jpeg" alt="Ruta turística Turespaña Londres 6">
+            </div>
+
+            <div class="hero-contenido">
+                <h1>Vive la esencia de España sin salir de Londres</h1>
+                <p>Rutas guiadas oficiales por los rincones históricos, gastronómicos y culturales que unen Londres con España. Reserva tu plaza con guías expertos.</p>
+                <a href="tours.html" class="btn">Ver catálogo de tours</a>
+            </div>
         </section>
 
-        <!-- Sección 2: Vídeo promocional creado con Inteligencia Artificial -->
-        <h2 class="titulo-seccion">Spot Promocional (Creado con IA)</h2>
+        <!-- Sección 2: Presentación de la propuesta, ubicación en Londres y vídeo promocional -->
+        <h2 class="titulo-seccion">Conectamos el estilo de vida londinense con la cultura y la comida típica de España a través de nuestras rutas temáticas.</h2>
         <section class="contenedor-video">
-            <p>Descubre en 15 segundos cómo conectamos el estilo de vida londinense con la cultura y el sol de España a través de nuestras rutas temáticas.</p>
+            <p style="font-size: 1.1rem; font-weight: 600;">
+                📍 Puedes encontrarnos en nuestra oficina de Londres
+                (<a href="https://maps.google.com/?q=64+North+Row+Mayfair+London" target="_blank" rel="noopener" style="color: #c8102e; text-decoration: underline;">64 North Row, Mayfair, Londres</a>)
+            </p>
             
             <!-- Reproductor HTML5 con dimensiones fijas para evitar saltos de pantalla al reproducir -->
-            <video controls playsinline poster="https://images.unsplash.com/photo-1529655683826-aba9b3e77383?auto=format&fit=crop&w=800&q=80" style="width: 100%; max-width: 800px; height: 450px; object-fit: cover; display: block; margin: 20px auto; border-radius: 10px; background: #000;">
+            <video controls playsinline poster="img/Gemini_Generated_Image_1157c23d307f982c%20(3).jpeg" style="width: 100%; max-width: 800px; height: 450px; object-fit: cover; display: block; margin: 20px auto; border-radius: 10px; background: #000;">
                 <source src="promo-ia.mp4" type="video/mp4">
                 Tu navegador no soporta la reproducción de vídeo HTML5.
             </video>
         </section>
 
-        <!-- Sección 3: Catálogo resumido de los tours más destacados -->
-        <h2 class="titulo-seccion">Tours Estrella en Londres</h2>
+        <!-- Sección 3: Tours destacados y ofertas de lanzamiento -->
+        <h2 class="titulo-seccion">Tours Estrella y Ofertas de Lanzamiento</h2>
         <section class="grid-tarjetas">
             
             <!-- Tarjeta Tour 1: Gastronomía -->
             <article class="tarjeta">
-                <img src="https://images.unsplash.com/photo-1515443961218-a51367888e4b?auto=format&fit=crop&w=600&q=80" alt="Tapas españolas en Borough Market Londres">
+                <img src="img/Gemini_Generated_Image_35df88e39c294221%20(1).jpeg" alt="Tapas españolas en Borough Market Londres">
                 <div class="tarjeta-contenido">
-                    <h3>Ruta de Tapas por Borough Market</h3>
+                    <span style="background: #c8102e; color: #fff; padding: 3px 10px; border-radius: 4px; font-size: 0.8rem; font-weight: bold;">🔥 OFERTA LANZAMIENTO -20%</span>
+                    <h3 style="margin-top: 0.5rem;">Ruta de Tapas por Borough Market</h3>
                     <p>Degustación guiada por los mejores puestos y tabernas españolas del mercado más famoso de Londres.</p>
-                    <p class="precio">35 £ / persona</p>
+                    <p class="precio"><del style="color: #888; font-size: 0.9rem;">35 £</del> 28 £ / persona</p>
                     <a href="contacto.html" class="btn">Reservar ahora</a>
                 </div>
             </article>
 
-            <!-- Tarjeta Tour 2: Arte y Cultura -->
+            <!-- Tarjeta Tour 2: Poetas Muertos -->
             <article class="tarjeta">
-                <img src="https://images.unsplash.com/photo-1543783207-ec64e4d95325?auto=format&fit=crop&w=600&q=80" alt="Arte español en Londres">
+                <img src="img/Gemini_Generated_Image_35df88e39c294221%20(2).jpeg" alt="El Tour de los Poetas Muertos en Londres">
                 <div class="tarjeta-contenido">
-                    <h3>Velázquez y Goya en la National Gallery</h3>
-                    <p>Visita guiada privada centrada en las obras maestras de la pintura española expuestas en Trafalgar Square.</p>
-                    <p class="precio">28 £ / persona</p>
+                    <span style="background: #eab308; color: #111; padding: 3px 10px; border-radius: 4px; font-size: 0.8rem; font-weight: bold;">✨ NUEVA RUTA</span>
+                    <h3 style="margin-top: 0.5rem;">El Tour de los Poetas Muertos</h3>
+                    <p>Conoce las casas, cafés y rincones donde vivieron y escribieron los personajes célebres e ilustres de Londres.</p>
+                    <p class="precio">24 £ / persona</p>
                     <a href="contacto.html" class="btn">Reservar ahora</a>
                 </div>
             </article>
 
-            <!-- Tarjeta Tour 3: Historia -->
+            <!-- Tarjeta Tour 3: London Paranormal -->
             <article class="tarjeta">
-                <img src="https://images.unsplash.com/photo-1520986606214-8b456906c813?auto=format&fit=crop&w=600&q=80" alt="Calles históricas de Londres">
+                <img src="img/Gemini_Generated_Image_cc071a97df63344e.jpeg" alt="London Paranormal cementerios y misterios">
                 <div class="tarjeta-contenido">
-                    <h3>Huellas de la Historia Hispánica en Londres</h3>
-                    <p>Un recorrido a pie desde Westminster hasta la City descubriendo la historia compartida entre ambas coronas.</p>
-                    <p class="precio">22 £ / persona</p>
+                    <span style="background: #c8102e; color: #fff; padding: 3px 10px; border-radius: 4px; font-size: 0.8rem; font-weight: bold;">🔥 OFERTA LANZAMIENTO</span>
+                    <h3 style="margin-top: 0.5rem;">London Paranormal: Cementerios y Misterios</h3>
+                    <p>Recorrido nocturno por los cementerios victorianos, callejones ocultos y lugares encantados de la ciudad.</p>
+                    <p class="precio"><del style="color: #888; font-size: 0.9rem;">30 £</del> 22 £ / persona</p>
                     <a href="contacto.html" class="btn">Reservar ahora</a>
                 </div>
             </article>
