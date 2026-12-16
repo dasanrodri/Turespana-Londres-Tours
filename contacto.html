@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Reservar Tour y Contacto | Turespaña Tours Londres</title>
+    <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+
+    <header>
+        <div class="logo">Turespaña <span>Londres Tours</span></div>
+        <nav>
+            <ul>
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="tours.html">Nuestros Tours</a></li>
+                <li><a href="estadisticas.html">Datos y Gráficas</a></li>
+                <li><a href="contacto.html" class="activo">Reservar / Contacto</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <h2 class="titulo-seccion">Reserva tu Tour o Contáctanos</h2>
+        <p style="margin-bottom: 1.5rem;">Rellena el siguiente formulario para solicitar tu plaza o pedir información. Recibirás confirmación directa en tu correo.</p>
+
+        <section class="formulario-caja">
+            <!-- SUSTITUYE TU_CORREO@gmail.com POR TU DIRECCIÓN DE EMAIL REAL -->
+            <form action="https://formsubmit.co/da.sanrodri@alum.uca.es" method="POST">
+                
+                <!-- Configuración opcional de FormSubmit para evitar spam y poner asunto -->
+                <input type="hidden" name="_subject" value="Nueva reserva desde Turespaña Londres Tours">
+                <input type="hidden" name="_captcha" value="false">
+
+                <div class="grupo-form">
+                    <label for="nombre">Nombre completo:</label>
+                    <input type="text" id="nombre" name="Nombre" required placeholder="Ej. Ana García">
+                </div>
+
+                <div class="grupo-form">
+                    <label for="email">Tu correo electrónico:</label>
+                    <input type="email" id="email" name="Email" required placeholder="ejemplo@correo.com">
+                </div>
+
+                <div class="grupo-form">
+                    <label for="tour">Selecciona el Tour deseado:</label>
+                    <select id="tour" name="Tour_Seleccionado" required>
+                        <option value="Ruta de Tapas por Borough Market (35 £)">1. Ruta de Tapas por Borough Market (35 £)</option>
+                        <option value="Maestros Españoles en la National Gallery (28 £)">2. Maestros Españoles en la National Gallery (28 £)</option>
+                        <option value="Huellas de la Historia Hispánica en Londres (22 £)">3. Huellas de la Historia Hispánica en Londres (22 £)</option>
+                        <option value="Noche de Flamenco y Vinos en el Soho (45 £)">4. Noche de Flamenco y Vinos en el Soho (45 £)</option>
+                        <option value="Consulta general">Otra consulta / Información turística</option>
+                    </select>
+                </div>
+
+                <div class="grupo-form">
+                    <label for="fecha">Fecha preferida y número de personas:</label>
+                    <input type="text" id="fecha" name="Fecha_y_Personas" required placeholder="Ej. 20 de mayo - 2 adultos">
+                </div>
+
+                <div class="grupo-form">
+                    <label for="mensaje">Comentarios o necesidades especiales:</label>
+                    <textarea id="mensaje" name="Mensaje" rows="4" placeholder="Alergias alimentarias, idioma preferido, dudas..."></textarea>
+                </div>
+
+                <button type="submit" class="btn" style="width: 100%;">Enviar Solicitud de Reserva</button>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Turespaña Tours Londres - Proyecto Académico | Oficina Española de Turismo en Londres</p>
+    </footer>
+
+</body>
+</html>

@@ -1,0 +1,236 @@
+/* Estilos generales - Turespaña Tours Londres */
+:root {
+    --rojo-espana: #c8102e;
+    --amarillo-sol: #f1bf00;
+    --oscuro: #1e293b;
+    --gris-claro: #f8fafc;
+    --texto: #334155;
+    --blanco: #ffffff;
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    line-height: 1.6;
+    color: var(--texto);
+    background-color: var(--gris-claro);
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+/* Barra de navegación */
+header {
+    background-color: var(--oscuro);
+    color: var(--blanco);
+    padding: 1rem 5%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    border-bottom: 4px solid var(--rojo-espana);
+}
+
+.logo {
+    font-size: 1.4rem;
+    font-weight: bold;
+    letter-spacing: 0.5px;
+}
+
+.logo span {
+    color: var(--amarillo-sol);
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 1.5rem;
+}
+
+nav a {
+    color: var(--blanco);
+    text-decoration: none;
+    font-weight: 500;
+    padding: 0.4rem 0.8rem;
+    border-radius: 4px;
+    transition: background 0.3s;
+}
+
+nav a:hover, nav a.activo {
+    background-color: var(--rojo-espana);
+}
+
+/* Contenedor principal */
+main {
+    flex: 1;
+    max-width: 1100px;
+    width: 90%;
+    margin: 2rem auto;
+}
+
+/* Portada (Hero) */
+.hero {
+    background: linear-gradient(rgba(30, 41, 59, 0.75), rgba(30, 41, 59, 0.75)), 
+                url('https://images.unsplash.com/photo-1513635269975-59663e0ac1ad?auto=format&fit=crop&w=1200&q=80') center/cover;
+    color: var(--blanco);
+    padding: 4rem 2rem;
+    border-radius: 10px;
+    text-align: center;
+    margin-bottom: 2.5rem;
+}
+
+.hero h1 {
+    font-size: 2.4rem;
+    margin-bottom: 1rem;
+}
+
+.hero p {
+    font-size: 1.15rem;
+    max-width: 700px;
+    margin: 0 auto 1.5rem auto;
+}
+
+.btn {
+    display: inline-block;
+    background-color: var(--rojo-espana);
+    color: var(--blanco);
+    padding: 0.8rem 1.6rem;
+    text-decoration: none;
+    border-radius: 6px;
+    font-weight: bold;
+    border: none;
+    cursor: pointer;
+    transition: background 0.3s;
+}
+
+.btn:hover {
+    background-color: #a00d25;
+}
+
+/* Títulos de sección */
+h2.titulo-seccion {
+    color: var(--oscuro);
+    border-left: 5px solid var(--rojo-espana);
+    padding-left: 0.8rem;
+    margin-bottom: 1.5rem;
+    font-size: 1.7rem;
+}
+
+/* Tarjetas de Tours y Galería */
+.grid-tarjetas {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
+    gap: 1.8rem;
+    margin-bottom: 2.5rem;
+}
+
+.tarjeta {
+    background: var(--blanco);
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+    display: flex;
+    flex-direction: column;
+}
+
+.tarjeta img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+}
+
+.tarjeta-contenido {
+    padding: 1.3rem;
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+}
+
+.tarjeta h3 {
+    color: var(--oscuro);
+    margin-bottom: 0.5rem;
+}
+
+.precio {
+    color: var(--rojo-espana);
+    font-weight: bold;
+    font-size: 1.2rem;
+    margin: 0.8rem 0;
+}
+
+.tarjeta .btn {
+    margin-top: auto;
+    text-align: center;
+}
+
+/* Contenedor de Vídeo IA */
+.contenedor-video {
+    background: var(--blanco);
+    padding: 1.5rem;
+    border-radius: 8px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+    text-align: center;
+    margin-bottom: 2.5rem;
+}
+
+.contenedor-video video {
+    width: 100%;
+    max-width: 800px;
+    border-radius: 6px;
+    margin-top: 1rem;
+}
+
+/* Contenedor de Gráficas */
+.caja-grafica {
+    background: var(--blanco);
+    padding: 1.5rem;
+    border-radius: 8px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+    margin-bottom: 2rem;
+}
+
+/* Formulario de Contacto / Reserva */
+.formulario-caja {
+    background: var(--blanco);
+    padding: 2rem;
+    border-radius: 8px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+    max-width: 650px;
+    margin: 0 auto;
+}
+
+.grupo-form {
+    margin-bottom: 1.2rem;
+}
+
+.grupo-form label {
+    display: block;
+    font-weight: bold;
+    margin-bottom: 0.4rem;
+}
+
+.grupo-form input,
+.grupo-form select,
+.grupo-form textarea {
+    width: 100%;
+    padding: 0.75rem;
+    border: 1px solid #cbd5e1;
+    border-radius: 5px;
+    font-size: 1rem;
+    font-family: inherit;
+}
+
+/* Pie de página */
+footer {
+    background-color: var(--oscuro);
+    color: #cbd5e1;
+    text-align: center;
+    padding: 1.5rem;
+    margin-top: auto;
+    font-size: 0.9rem;
+}
