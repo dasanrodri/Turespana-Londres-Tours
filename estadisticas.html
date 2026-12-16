@@ -1,6 +1,7 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
+    <!-- Configuración básica, codificación de caracteres y enlace a la hoja de estilos CSS -->
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Estadísticas en Tiempo Real | Turespaña Tours Londres</title>
@@ -8,6 +9,9 @@
 </head>
 <body>
 
+    <!-- ========================================================= -->
+    <!-- CABECERA Y MENÚ DE NAVEGACIÓN PRINCIPAL                   -->
+    <!-- ========================================================= -->
     <header>
         <div class="logo">Turespaña <span>Londres Tours</span></div>
         <nav>
@@ -20,19 +24,27 @@
         </nav>
     </header>
 
+    <!-- ========================================================= -->
+    <!-- CONTENIDO PRINCIPAL: ESTADÍSTICAS Y GRÁFICAS EN VIVO      -->
+    <!-- ========================================================= -->
     <main>
         <h2 class="titulo-seccion">Demanda y Ventas de Tours (Actualización Automática)</h2>
         <p style="margin-bottom: 1.5rem;">Esta gráfica está conectada directamente a nuestra base de datos en Google Spreadsheets. Cualquier cambio en las reservas mensuales se refleja automáticamente aquí.</p>
 
+        <!-- Sección de la gráfica incrustada desde Google Sheets -->
         <section class="caja-grafica" style="text-align: center; overflow-x: auto;">
             <h3>Reservas Mensuales por Ruta Temática</h3>
             <br>
             
-            <!-- PEGA AQUÍ TU IFRAME DE GOOGLE SHEETS (borra esta línea y pega tu código iframe) -->
+            <!-- Gráfica interactiva conectada a Google Spreadsheets -->
+            <iframe width="600" height="371" seamless frameborder="0" scrolling="no" src="https://docs.google.com/spreadsheets/d/e/2PACX-1vSRRm3fdnGbSYJNX8ZeTbFEJqwFXmWOVkZUWc07C74Lca_mwjEknwfJ0xbtk_twNhEhDiOwWkOvek2N/pubchart?oid=89187410&amp;format=interactive"></iframe>
 
         </section>
     </main>
 
+    <!-- ========================================================= -->
+    <!-- PIE DE PÁGINA (FOOTER)                                    -->
+    <!-- ========================================================= -->
     <footer>
         <p>&copy; 2026 Turespaña Tours Londres - Proyecto Académico | Oficina Española de Turismo en Londres</p>
     </footer>
