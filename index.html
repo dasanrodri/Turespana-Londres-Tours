@@ -1,12 +1,68 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
+    <!-- Configuración básica, codificación de caracteres y enlace a la hoja de estilos CSS -->
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Turespaña Tours Londres - Inicio</title>
+    <title>Turespaña Tours Londres | Descubre España en el corazón de Reino Unido</title>
     <link rel="stylesheet" href="css/estilos.css">
+
+    <!-- Estilos específicos para el carrusel automático de fondo en la portada -->
+    <style>
+        .hero-carrusel {
+            position: relative;
+            overflow: hidden;
+            background: #111;
+        }
+        .hero-carrusel .carrusel-fondo {
+            position: absolute;
+            inset: 0;
+            z-index: 0;
+        }
+        .hero-carrusel .carrusel-fondo img {
+            position: absolute;
+            inset: 0;
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            opacity: 0;
+            animation: paseDiapositivas 30s infinite;
+        }
+        /* Retraso escalonado de 5 segundos para cada una de las 6 imágenes */
+        .hero-carrusel .carrusel-fondo img:nth-child(1) { animation-delay: 0s; }
+        .hero-carrusel .carrusel-fondo img:nth-child(2) { animation-delay: 5s; }
+        .hero-carrusel .carrusel-fondo img:nth-child(3) { animation-delay: 10s; }
+        .hero-carrusel .carrusel-fondo img:nth-child(4) { animation-delay: 15s; }
+        .hero-carrusel .carrusel-fondo img:nth-child(5) { animation-delay: 20s; }
+        .hero-carrusel .carrusel-fondo img:nth-child(6) { animation-delay: 25s; }
+
+        /* Capa oscura semitransparente para asegurar la legibilidad del texto fijo */
+        .hero-carrusel::after {
+            content: "";
+            position: absolute;
+            inset: 0;
+            background: rgba(15, 23, 42, 0.58);
+            z-index: 1;
+        }
+        /* Contenido fijo por encima del carrusel */
+        .hero-carrusel .hero-contenido {
+            position: relative;
+            z-index: 2;
+        }
+        @keyframes paseDiapositivas {
+            0%   { opacity: 0; transform: scale(1); }
+            4%   { opacity: 1; }
+            17%  { opacity: 1; }
+            21%  { opacity: 0; transform: scale(1.06); }
+            100% { opacity: 0; }
+        }
+    </style>
 </head>
 <body>
+
+    <!-- ========================================================= -->
+    <!-- CABECERA Y MENÚ DE NAVEGACIÓN PRINCIPAL                   -->
+    <!-- ========================================================= -->
     <header>
         <div class="logo">Turespaña <span>Londres Tours</span></div>
         <nav>
@@ -16,50 +72,96 @@
                 <li><a href="estadisticas.html">Datos y Gráficas</a></li>
                 <li><a href="contacto.html">Reservar / Contacto</a></li>
             </ul>
-            <div id="google_translate_element" style="margin-left: 15px;"></div>
         </nav>
     </header>
 
-    <section class="hero">
-        <div class="hero-contenido">
-            <h1>Descubre Londres en Español</h1>
-            <p>9 rutas temáticas diseñadas para que no te pierdas ni un detalle de la capital británica.</p>
-            <a href="tours.html" class="btn">Ver los 9 Tours</a>
-        </div>
-    </section>
+    <!-- ========================================================= -->
+    <!-- CONTENIDO PRINCIPAL DE LA PÁGINA DE INICIO                -->
+    <!-- ========================================================= -->
+    <main>
 
-    <main class="contenedor">
-        <section class="presentacion">
-            <h2>¿Por qué viajar con Turespaña Londres Tours?</h2>
-            <div class="grid-tres">
-                <div class="tarjeta-info">
-                    <h3>Guías en Español</h3>
-                    <p>Disfruta de explicaciones cercanas, amenas y llenas de curiosidades en tu idioma.</p>
-                </div>
-                <div class="tarjeta-info">
-                    <h3>Grupos Reducidos</h3>
-                    <p>Garantizamos una experiencia cómoda y personalizada en cada uno de nuestros recorridos.</p>
-                </div>
-                <div class="tarjeta-info">
-                    <h3>Rutas Temáticas</h3>
-                    <p>Desde el Museo Británico y la arquitectura victoriana hasta el Soho y los mercados navideños.</p>
-                </div>
+        <!-- Sección 1: Portada principal con carrusel automático de las 6 imágenes y texto fijo -->
+        <section class="hero hero-carrusel">
+            <div class="carrusel-fondo">
+                <img src="img/Gemini_Generated_Image_1157c23d307f982c%20(3).jpeg" alt="Buckingham Palace Londres">
+                <img src="img/Gemini_Generated_Image_35df88e39c294221%20(1).jpeg" alt="Harrods Knightsbridge Londres">
+                <img src="img/Gemini_Generated_Image_35df88e39c294221%20(2).jpeg" alt="Cementerio histórico Londres Paranormal">
+                <img src="img/Gemini_Generated_Image_35df88e39c294221%20(3).jpeg" alt="Degustación de tapas españolas en Borough Market">
+                <img src="img/Gemini_Generated_Image_cc071a97df63344e%20(1).jpeg" alt="Ruta guiada navideña en Londres">
+                <img src="img/Gemini_Generated_Image_cc071a97df63344e.jpeg" alt="Guía en el Tour de los Poetas Muertos">
             </div>
+
+            <div class="hero-contenido">
+                <h1>Vive la esencia de España sin salir de Londres</h1>
+                <p>Rutas guiadas oficiales por los rincones históricos, gastronómicos y culturales que unen Londres con España. Reserva tu plaza con guías expertos.</p>
+                <a href="tours.html" class="btn">Ver catálogo de tours</a>
+            </div>
+        </section>
+
+        <!-- Sección 2: Presentación de la propuesta, ubicación en Londres y vídeo promocional -->
+        <h2 class="titulo-seccion">Conectamos el estilo de vida londinense con la cultura y la comida típica de España a través de nuestras rutas temáticas.</h2>
+        <section class="contenedor-video">
+            <p style="font-size: 1.1rem; font-weight: 600;">
+                📍 Puedes encontrarnos en nuestra oficina de Londres
+                (<a href="https://maps.google.com/?q=64+North+Row+Mayfair+London" target="_blank" rel="noopener" style="color: #c8102e; text-decoration: underline;">64 North Row, Mayfair, Londres</a>)
+            </p>
+            
+            <!-- Reproductor HTML5 con dimensiones fijas para evitar saltos de pantalla al reproducir -->
+            <video controls playsinline poster="img/Gemini_Generated_Image_1157c23d307f982c%20(3).jpeg" style="width: 100%; max-width: 800px; height: 450px; object-fit: cover; display: block; margin: 20px auto; border-radius: 10px; background: #000;">
+                <source src="promo-ia.mp4" type="video/mp4">
+                Tu navegador no soporta la reproducción de vídeo HTML5.
+            </video>
+        </section>
+
+        <!-- Sección 3: Tours destacados y ofertas de lanzamiento con cada foto en su tema -->
+        <h2 class="titulo-seccion">Tours Estrella y Ofertas de Lanzamiento</h2>
+        <section class="grid-tarjetas">
+            
+            <!-- Tarjeta Tour 1: Gastronomía española (Foto local de personas de tapas) -->
+            <article class="tarjeta">
+                <img src="img/Gemini_Generated_Image_35df88e39c294221%20(3).jpeg" alt="Personas disfrutando tapas españolas en Borough Market">
+                <div class="tarjeta-contenido">
+                    <span style="background: #c8102e; color: #fff; padding: 3px 10px; border-radius: 4px; font-size: 0.8rem; font-weight: bold;">🔥 OFERTA LANZAMIENTO -20%</span>
+                    <h3 style="margin-top: 0.5rem;">Ruta de Tapas por Borough Market</h3>
+                    <p>Degustación guiada por los mejores puestos y tabernas españolas del mercado más famoso de Londres.</p>
+                    <p class="precio"><del style="color: #888; font-size: 0.9rem;">35 £</del> 28 £ / persona</p>
+                    <a href="contacto.html" class="btn">Reservar ahora</a>
+                </div>
+            </article>
+
+            <!-- Tarjeta Tour 2: Poetas Muertos (Foto local del guía con una foto) -->
+            <article class="tarjeta">
+                <img src="img/Gemini_Generated_Image_cc071a97df63344e.jpeg" alt="Guía en El Tour de los Poetas Muertos en Londres">
+                <div class="tarjeta-contenido">
+                    <span style="background: #eab308; color: #111; padding: 3px 10px; border-radius: 4px; font-size: 0.8rem; font-weight: bold;">✨ NUEVA RUTA</span>
+                    <h3 style="margin-top: 0.5rem;">El Tour de los Poetas Muertos</h3>
+                    <p>Conoce las casas, cafés y rincones donde vivieron y escribieron los personajes célebres e ilustres de Londres.</p>
+                    <p class="precio">24 £ / persona</p>
+                    <a href="contacto.html" class="btn">Reservar ahora</a>
+                </div>
+            </article>
+
+            <!-- Tarjeta Tour 3: London Paranormal (Foto local del cementerio) -->
+            <article class="tarjeta">
+                <img src="img/Gemini_Generated_Image_35df88e39c294221%20(2).jpeg" alt="Cementerio histórico en London Paranormal">
+                <div class="tarjeta-contenido">
+                    <span style="background: #c8102e; color: #fff; padding: 3px 10px; border-radius: 4px; font-size: 0.8rem; font-weight: bold;">🔥 OFERTA LANZAMIENTO</span>
+                    <h3 style="margin-top: 0.5rem;">London Paranormal: Cementerios y Misterios</h3>
+                    <p>Recorrido nocturno por los cementerios victorianos, callejones ocultos y lugares encantados de la ciudad.</p>
+                    <p class="precio"><del style="color: #888; font-size: 0.9rem;">30 £</del> 22 £ / persona</p>
+                    <a href="contacto.html" class="btn">Reservar ahora</a>
+                </div>
+            </article>
+
         </section>
     </main>
 
+    <!-- ========================================================= -->
+    <!-- PIE DE PÁGINA (FOOTER)                                    -->
+    <!-- ========================================================= -->
     <footer>
-        <p>&copy; 2026 Turespaña Londres Tours. Todos los derechos reservados.</p>
+        <p>&copy; 2026 Turespaña Tours Londres - Proyecto Académico | Oficina Española de Turismo en Londres</p>
     </footer>
 
-    <script type="text/javascript">
-    function googleTranslateElementInit() {
-      new google.translate.TranslateElement({
-        pageLanguage: 'es',
-        includedLanguages: 'en,fr,de,it,pt'
-      }, 'google_translate_element');
-    }
-    </script>
-    <script type="text/javascript" src="https://translate.google.com/translate_a/element.js?cb=googleTranslateElementInit"></script>
 </body>
 </html>
