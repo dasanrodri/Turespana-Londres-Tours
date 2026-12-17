@@ -1,18 +1,13 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
-    <!-- Configuración básica, codificación de caracteres y enlace a la hoja de estilos CSS -->
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Reservar Tour y Contacto | Turespaña Tours Londres</title>
+    <title>Turespaña Tours Londres - Reservar / Contacto</title>
     <link rel="stylesheet" href="css/estilos.css">
 </head>
 <body>
-
-    <!-- ========================================================= -->
-    <!-- CABECERA Y MENÚ DE NAVEGACIÓN PRINCIPAL                   -->
-    <!-- ========================================================= -->
-    <<header>
+    <header>
         <div class="logo">Turespaña <span>Londres Tours</span></div>
         <nav>
             <ul>
@@ -25,71 +20,52 @@
         </nav>
     </header>
 
-    <!-- ========================================================= -->
-    <!-- CONTENIDO PRINCIPAL: FORMULARIO DE RESERVA Y CONTACTO     -->
-    <!-- ========================================================= -->
-    <main>
-        <!-- Título e instrucciones de la página de reservas -->
-        <h2 class="titulo-seccion">Reserva tu Tour o Contáctanos</h2>
-        <p style="margin-bottom: 1.5rem;">Rellena el siguiente formulario para solicitar tu plaza o pedir información. Recibirás confirmación directa en tu correo.</p>
+    <main class="contenedor">
+        <h1 class="titulo-seccion">Reserva tu Tour o Contáctanos</h1>
+        <p class="subtitulo-seccion">Rellena el formulario y te responderemos en menos de 24 horas.</p>
 
-        <!-- Contenedor del formulario conectado mediante FormSubmit -->
-        <section class="formulario-caja">
-            <!-- Envío directo de solicitudes al correo electrónico del proyecto -->
-            <form action="https://formsubmit.co/da.sanrodri@alum.uca.es" method="POST">
-                
-                <!-- Campos ocultos de configuración del envío (asunto y filtro antispam) -->
-                <input type="hidden" name="_subject" value="Nueva reserva desde Turespaña Londres Tours">
-                <input type="hidden" name="_captcha" value="false">
+        <form class="formulario-contacto" action="#" method="POST">
+            <label for="nombre">Nombre completo:</label>
+            <input type="text" id="nombre" name="nombre" required placeholder="Tu nombre">
 
-                <!-- Campo 1: Nombre y apellidos del cliente -->
-                <div class="grupo-form">
-                    <label for="nombre">Nombre completo:</label>
-                    <input type="text" id="nombre" name="Nombre" required placeholder="Ej. Ana García">
-                </div>
+            <label for="email">Correo electrónico:</label>
+            <input type="email" id="email" name="email" required placeholder="tu@email.com">
 
-                <!-- Campo 2: Correo electrónico de contacto -->
-                <div class="grupo-form">
-                    <label for="email">Tu correo electrónico:</label>
-                    <input type="email" id="email" name="Email" required placeholder="ejemplo@correo.com">
-                </div>
+            <label for="tour">Selecciona un Tour:</label>
+            <select id="tour" name="tour">
+                <option value="museo">Museo Británico</option>
+                <option value="victoriana">Arquitectura Victoriana</option>
+                <option value="navidad">Navidad en Londres</option>
+                <option value="soho">Soho y Chinatown</option>
+                <option value="harrods">Harrods y Knightsbridge</option>
+                <option value="imprescindible">Londres Imprescindible</option>
+                <option value="tower">La City y Tower Bridge</option>
+                <option value="camden">Camden Town Alternativo</option>
+                <option value="notting">Notting Hill y Portobello</option>
+            </select>
 
-                <!-- Campo 3: Desplegable con las rutas temáticas disponibles -->
-                <div class="grupo-form">
-                    <label for="tour">Selecciona el Tour deseado:</label>
-                    <select id="tour" name="Tour_Seleccionado" required>
-                        <option value="Ruta de Tapas por Borough Market (35 £)">1. Ruta de Tapas por Borough Market (35 £)</option>
-                        <option value="Maestros Españoles en la National Gallery (28 £)">2. Maestros Españoles en la National Gallery (28 £)</option>
-                        <option value="Huellas de la Historia Hispánica en Londres (22 £)">3. Huellas de la Historia Hispánica en Londres (22 £)</option>
-                        <option value="Noche de Flamenco y Vinos en el Soho (45 £)">4. Noche de Flamenco y Vinos en el Soho (45 £)</option>
-                        <option value="Consulta general">Otra consulta / Información turística</option>
-                    </select>
-                </div>
+            <label for="fecha">Fecha deseada:</label>
+            <input type="date" id="fecha" name="fecha" required>
 
-                <!-- Campo 4: Fecha deseada y número de asistentes -->
-                <div class="grupo-form">
-                    <label for="fecha">Fecha preferida y número de personas:</label>
-                    <input type="text" id="fecha" name="Fecha_y_Personas" required placeholder="Ej. 20 de mayo - 2 adultos">
-                </div>
+            <label for="mensaje">Comentarios o número de personas:</label>
+            <textarea id="mensaje" name="mensaje" rows="4" placeholder="Cuéntanos cuántas personas sois o si tienes alguna duda..."></textarea>
 
-                <!-- Campo 5: Observaciones adicionales o alergias -->
-                <div class="grupo-form">
-                    <label for="mensaje">Comentarios o necesidades especiales:</label>
-                    <textarea id="mensaje" name="Mensaje" rows="4" placeholder="Alergias alimentarias, idioma preferido, dudas..."></textarea>
-                </div>
-
-                <!-- Botón de envío del formulario -->
-                <button type="submit" class="btn" style="width: 100%;">Enviar Solicitud de Reserva</button>
-            </form>
-        </section>
+            <button type="submit" class="btn">Enviar Reserva</button>
+        </form>
     </main>
 
-    <!-- ========================================================= -->
-    <!-- PIE DE PÁGINA (FOOTER)                                    -->
-    <!-- ========================================================= -->
     <footer>
-        <p>&copy; 2026 Turespaña Tours Londres - Proyecto Académico | Oficina Española de Turismo en Londres</p>
+        <p>&copy; 2026 Turespaña Londres Tours. Todos los derechos reservados.</p>
     </footer>
 
+    <script type="text/javascript">
+    function googleTranslateElementInit() {
+      new google.translate.TranslateElement({
+        pageLanguage: 'es',
+        includedLanguages: 'en,fr,de,it,pt'
+      }, 'google_translate_element');
+    }
+    </script>
+    <script type="text/javascript" src="https://translate.google.com/translate_a/element.js?cb=googleTranslateElementInit"></script>
 </body>
 </html>
