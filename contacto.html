@@ -4,8 +4,62 @@
     <!-- Configuración básica, codificación de caracteres y enlace a la hoja de estilos CSS -->
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Estadísticas en Tiempo Real | Turespaña Tours Londres</title>
+    <title>Reservar / Contacto | Turespaña Tours Londres</title>
     <link rel="stylesheet" href="css/estilos.css">
+    <style>
+        .contenedor-contacto {
+            max-width: 750px;
+            margin: 0 auto 3rem auto;
+            background: #ffffff;
+            padding: 2rem;
+            border-radius: 10px;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+        }
+        .campo-formulario {
+            margin-bottom: 1.2rem;
+            text-align: left;
+        }
+        .campo-formulario label {
+            display: block;
+            font-weight: 600;
+            margin-bottom: 0.4rem;
+            color: #1e293b;
+        }
+        .campo-formulario input,
+        .campo-formulario select,
+        .campo-formulario textarea {
+            width: 100%;
+            padding: 0.75rem;
+            border: 1px solid #cbd5e1;
+            border-radius: 6px;
+            font-size: 1rem;
+            font-family: inherit;
+            box-sizing: border-box;
+        }
+        .campo-formulario input:focus,
+        .campo-formulario select:focus,
+        .campo-formulario textarea:focus {
+            outline: none;
+            border-color: #c8102e;
+        }
+        .fila-doble {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 1rem;
+        }
+        @media (max-width: 600px) {
+            .fila-doble {
+                grid-template-columns: 1fr;
+            }
+        }
+        .info-oficina {
+            margin-top: 2rem;
+            padding-top: 1.5rem;
+            border-top: 1px solid #e2e8f0;
+            font-size: 0.95rem;
+            color: #475569;
+        }
+    </style>
 </head>
 <body>
 
@@ -18,27 +72,74 @@
             <ul>
                 <li><a href="index.html">Inicio</a></li>
                 <li><a href="tours.html">Nuestros Tours</a></li>
-                <li><a href="estadisticas.html" class="activo">Datos y Gráficas</a></li>
-                <li><a href="contacto.html">Reservar / Contacto</a></li>
+                <li><a href="estadisticas.html">Datos y Gráficas</a></li>
+                <li><a href="contacto.html" class="activo">Reservar / Contacto</a></li>
             </ul>
         </nav>
     </header>
 
     <!-- ========================================================= -->
-    <!-- CONTENIDO PRINCIPAL: ESTADÍSTICAS Y GRÁFICAS EN VIVO      -->
+    <!-- CONTENIDO PRINCIPAL: FORMULARIO DE RESERVA Y CONTACTO     -->
     <!-- ========================================================= -->
     <main>
-        <h2 class="titulo-seccion">Demanda y Ventas de Tours</h2>
-        <p style="margin-bottom: 1.5rem;">Esta gráfica está conectada directamente a nuestra base de datos en Google Spreadsheets. Cualquier cambio en las reservas mensuales se refleja automáticamente aquí.</p>
+        <h2 class="titulo-seccion">Reserva tu Plaza o Contáctanos</h2>
+        <p style="margin-bottom: 2rem; text-align: center;">Completa el formulario para solicitar tu reserva en cualquiera de nuestras 9 rutas guiadas por Londres o enviarnos una consulta.</p>
 
-        <!-- Sección de la gráfica incrustada desde Google Sheets -->
-        <section class="caja-grafica" style="text-align: center; overflow-x: auto;">
-            <h3>Reservas Mensuales por Ruta Temática</h3>
-            <br>
-            
-            <!-- Gráfica interactiva conectada a Google Spreadsheets -->
-            <iframe width="600" height="371" seamless frameborder="0" scrolling="no" src="https://docs.google.com/spreadsheets/d/e/2PACX-1vSRRm3fdnGbSYJNX8ZeTbFEJqwFXmWOVkZUWc07C74Lca_mwjEknwfJ0xbtk_twNhEhDiOwWkOvek2N/pubchart?oid=89187410&amp;format=interactive"></iframe>
+        <section class="contenedor-contacto">
+            <form action="#" method="post">
+                
+                <div class="fila-doble">
+                    <div class="campo-formulario">
+                        <label for="nombre">Nombre completo *</label>
+                        <input type="text" id="nombre" name="nombre" placeholder="Tu nombre y apellidos" required>
+                    </div>
 
+                    <div class="campo-formulario">
+                        <label for="email">Correo electrónico *</label>
+                        <input type="email" id="email" name="email" placeholder="ejemplo@correo.com" required>
+                    </div>
+                </div>
+
+                <div class="campo-formulario">
+                    <label for="tour">Selecciona el tour *</label>
+                    <select id="tour" name="tour" required>
+                        <option value="">-- Elige una ruta temática --</option>
+                        <option value="tapas">1. Ruta de Tapas y Comida Española (28 £)</option>
+                        <option value="museos">2. Ruta de Museos: Maestros Españoles (28 £)</option>
+                        <option value="poetas">3. El Tour de los Poetas Muertos (24 £)</option>
+                        <option value="paranormal">4. London Paranormal: Cementerios y Misterios (22 £)</option>
+                        <option value="victoriana">5. Ruta de la Época Victoriana (25 £)</option>
+                        <option value="navidad">6. Ruta del Alumbrado de Navidad (26 £)</option>
+                        <option value="shopping">7. Ruta de Shopping y Mercadillos (19 £)</option>
+                        <option value="hispanica">8. Huellas de la Historia Hispánica (22 £)</option>
+                        <option value="flamenco">9. Noche de Flamenco y Vinos en el Soho (45 £)</option>
+                    </select>
+                </div>
+
+                <div class="fila-doble">
+                    <div class="campo-formulario">
+                        <label for="fecha">Fecha deseada *</label>
+                        <input type="date" id="fecha" name="fecha" required>
+                    </div>
+
+                    <div class="campo-formulario">
+                        <label for="personas">Número de personas *</label>
+                        <input type="number" id="personas" name="personas" min="1" max="20" value="2" required>
+                    </div>
+                </div>
+
+                <div class="campo-formulario">
+                    <label for="mensaje">Comentarios o dudas adicionales</label>
+                    <textarea id="mensaje" name="mensaje" rows="4" placeholder="Alergias alimentarias, necesidades especiales, preguntas sobre el punto de encuentro..."></textarea>
+                </div>
+
+                <button type="submit" class="btn" style="width: 100%; font-size: 1.05rem; cursor: pointer; border: none;">Enviar solicitud de reserva</button>
+            </form>
+
+            <div class="info-oficina">
+                <p><strong>📍 Oficina en Londres:</strong> <a href="https://maps.google.com/?q=64+North+Row+Mayfair+London" target="_blank" rel="noopener" style="color: #c8102e; text-decoration: underline;">64 North Row, Mayfair, Londres</a></p>
+                <p style="margin-top: 0.4rem;"><strong>🕒 Horario de atención:</strong> Lunes a domingo, de 09:00 a 19:00 h</p>
+            </div>
         </section>
     </main>
 
