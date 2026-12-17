@@ -1,17 +1,12 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
-    <!-- Configuración básica, codificación de caracteres y enlace a la hoja de estilos CSS -->
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Nuestros Tours | Turespaña Tours Londres</title>
+    <title>Turespaña Tours Londres - Nuestros Tours</title>
     <link rel="stylesheet" href="css/estilos.css">
 </head>
 <body>
-
-    <!-- ========================================================= -->
-    <!-- CABECERA Y MENÚ DE NAVEGACIÓN PRINCIPAL                   -->
-    <!-- ========================================================= -->
     <header>
         <div class="logo">Turespaña <span>Londres Tours</span></div>
         <nav>
@@ -25,142 +20,106 @@
         </nav>
     </header>
 
-    <!-- ========================================================= -->
-    <!-- CONTENIDO PRINCIPAL: CATÁLOGO COMPLETO DE TOURS           -->
-    <!-- ========================================================= -->
-    <main>
-        <!-- Título e introducción del catálogo oficial con aviso promocional -->
-        <h2 class="titulo-seccion">Catálogo Oficial de Tours por Londres (2026)</h2>
-        <p style="margin-bottom: 1rem;">Elige tu experiencia temática. Todos nuestros recorridos incluyen guía oficial bilingüe (español/inglés) y material informativo de destinos en España.</p>
-        <p style="background: #fff3cd; border-left: 4px solid #c8102e; padding: 12px 16px; margin-bottom: 2rem; border-radius: 6px;">
-            <strong>🎉 Oferta Especial de Lanzamiento:</strong> Aprovecha descuentos directos de hasta el 25 % en nuestras nuevas rutas temáticas reservando este mes.
-        </p>
+    <main class="contenedor">
+        <h1 class="titulo-seccion">Nuestros 9 Tours Temáticos</h1>
+        <p class="subtitulo-seccion">Elige tu próxima aventura por Londres.</p>
 
-        <!-- Cuadrícula de tarjetas con las 9 rutas temáticas disponibles -->
-        <section class="grid-tarjetas">
-            
-            <!-- Tour 1: Gastronomía española (Foto local de personas de tapas en Borough Market) -->
-            <article class="tarjeta">
-                <img src="img/Gemini_Generated_Image_35df88e39c294221%20(3).jpeg" alt="Personas de tapas en Borough Market Londres">
-                <div class="tarjeta-contenido">
-                    <span style="background: #c8102e; color: #fff; padding: 3px 10px; border-radius: 4px; font-size: 0.8rem; font-weight: bold;">🔥 OFERTA LANZAMIENTO -20%</span>
-                    <h3 style="margin-top: 0.5rem;">1. Ruta de Tapas y Comida Española</h3>
-                    <p><strong>Duración:</strong> 3 horas | <strong>Salida:</strong> Borough Market (12:00h)</p>
-                    <p style="margin-top: 0.5rem;">Recorre los puestos gourmet y tabernas españolas más emblemáticas de Londres con degustación de jamón ibérico, tortilla, quesos manchegos y vinos.</p>
-                    <p class="precio"><del style="color: #888; font-size: 0.9rem;">35 £</del> 28 £ / persona</p>
-                    <a href="contacto.html" class="btn">Reservar plaza</a>
+        <div class="grid-tours">
+            <article class="tarjeta-tour">
+                <img src="img/Museo británico.jpg" alt="Museo Británico">
+                <div class="info-tour">
+                    <h3>Museo Británico</h3>
+                    <p>Un recorrido por los tesoros de la humanidad: la Piedra Rosetta, las momias egipcias y más.</p>
+                    <a href="contacto.html" class="btn-pequeno">Reservar</a>
                 </div>
             </article>
 
-            <!-- Tour 2: Ruta de Museos (Foto local Museo británico.jpg) -->
-            <article class="tarjeta">
-                <img src="img/Museo%20británico.jpg" alt="Fachada del Museo Británico en Londres">
-                <div class="tarjeta-contenido">
-                    <h3>2. Ruta de Museos: Maestros Españoles</h3>
-                    <p><strong>Duración:</strong> 2,5 horas | <strong>Salida:</strong> Trafalgar Square (10:30h)</p>
-                    <p style="margin-top: 0.5rem;">Visita guiada por la National Gallery y el British Museum centrada en Velázquez, Goya, El Greco y los tesoros hispánicos expuestos en Londres.</p>
-                    <p class="precio">28 £ / persona</p>
-                    <a href="contacto.html" class="btn">Reservar plaza</a>
+            <article class="tarjeta-tour">
+                <img src="img/arquitectura victoriana.jpg" alt="Arquitectura Victoriana">
+                <div class="info-tour">
+                    <h3>Arquitectura Victoriana</h3>
+                    <p>Descubre el esplendor arquitectónico del siglo XIX en las calles y palacios de Londres.</p>
+                    <a href="contacto.html" class="btn-pequeno">Reservar</a>
                 </div>
             </article>
 
-            <!-- Tour 3: El Tour de los Poetas Muertos (Foto local del guía con una foto) -->
-            <article class="tarjeta">
-                <img src="img/Gemini_Generated_Image_cc071a97df63344e.jpeg" alt="Guía mostrando fotografía histórica en El Tour de los Poetas Muertos">
-                <div class="tarjeta-contenido">
-                    <span style="background: #eab308; color: #111; padding: 3px 10px; border-radius: 4px; font-size: 0.8rem; font-weight: bold;">✨ NUEVA RUTA</span>
-                    <h3 style="margin-top: 0.5rem;">3. El Tour de los Poetas Muertos</h3>
-                    <p><strong>Duración:</strong> 2,5 horas | <strong>Salida:</strong> Bloomsbury Square (11:00h)</p>
-                    <p style="margin-top: 0.5rem;">Conoce las residencias, librerías y cafés donde vivieron todos los personajes célebres de la literatura y el arte que dejaron huella en Londres.</p>
-                    <p class="precio">24 £ / persona</p>
-                    <a href="contacto.html" class="btn">Reservar plaza</a>
+            <article class="tarjeta-tour">
+                <img src="img/angeles navidad.jpg" alt="Luces de Navidad">
+                <div class="info-tour">
+                    <h3>Navidad en Londres</h3>
+                    <p>Pasea bajo las icónicas luces de Regent Street y disfruta de los mercadillos navideños.</p>
+                    <a href="contacto.html" class="btn-pequeno">Reservar</a>
                 </div>
             </article>
 
-            <!-- Tour 4: London Paranormal (Foto local del cementerio) -->
-            <article class="tarjeta">
-                <img src="img/Gemini_Generated_Image_35df88e39c294221%20(2).jpeg" alt="Cementerio histórico en London Paranormal">
-                <div class="tarjeta-contenido">
-                    <span style="background: #c8102e; color: #fff; padding: 3px 10px; border-radius: 4px; font-size: 0.8rem; font-weight: bold;">🔥 OFERTA LANZAMIENTO -25%</span>
-                    <h3 style="margin-top: 0.5rem;">4. London Paranormal: Cementerios y Misterios</h3>
-                    <p><strong>Duración:</strong> 2,5 horas | <strong>Salida:</strong> Estación Highgate (19:30h)</p>
-                    <p style="margin-top: 0.5rem;">Adéntrate al anochecer en los cementerios históricos, antiguas abadías y lugares encantados más estremecedores de la capital británica.</p>
-                    <p class="precio"><del style="color: #888; font-size: 0.9rem;">30 £</del> 22 £ / persona</p>
-                    <a href="contacto.html" class="btn">Reservar plaza</a>
+            <article class="tarjeta-tour">
+                <img src="img/soho.jpg" alt="Barrio del Soho">
+                <div class="info-tour">
+                    <h3>Soho y Chinatown</h3>
+                    <p>El corazón bohemio, gastronómico y musical de la capital británica.</p>
+                    <a href="contacto.html" class="btn-pequeno">Reservar</a>
                 </div>
             </article>
 
-            <!-- Tour 5: Ruta de Época Victoriana (Foto local arquitectura victoriana.jpg) -->
-            <article class="tarjeta">
-                <img src="img/arquitectura%20victoriana.jpg" alt="Arquitectura victoriana en Londres">
-                <div class="tarjeta-contenido">
-                    <h3>5. Ruta de la Época Victoriana</h3>
-                    <p><strong>Duración:</strong> 2,5 horas | <strong>Salida:</strong> Westminster / Royal Albert Hall (15:30h)</p>
-                    <p style="margin-top: 0.5rem;">Viaja al Londres del siglo XIX descubriendo la arquitectura neogótica y victoriana, las historias de la reina Victoria y la vida cotidiana de la época.</p>
-                    <p class="precio">25 £ / persona</p>
-                    <a href="contacto.html" class="btn">Reservar plaza</a>
+            <article class="tarjeta-tour">
+                <img src="img/Harrods.jpeg" alt="Harrods y Knightsbridge">
+                <div class="info-tour">
+                    <h3>Harrods y Knightsbridge</h3>
+                    <p>Lujo, historia y los escaparates más famosos del mundo en un paseo inolvidable.</p>
+                    <a href="contacto.html" class="btn-pequeno">Reservar</a>
                 </div>
             </article>
 
-            <!-- Tour 6: Ruta del Alumbrado de Navidad (Foto local angeles navidad.jpg) -->
-            <article class="tarjeta">
-                <img src="img/angeles%20navidad.jpg" alt="Ángeles del alumbrado de Navidad en Regent Street Londres">
-                <div class="tarjeta-contenido">
-                    <span style="background: #15803d; color: #fff; padding: 3px 10px; border-radius: 4px; font-size: 0.8rem; font-weight: bold;">🎄 EDICIÓN ESPECIAL</span>
-                    <h3 style="margin-top: 0.5rem;">6. Ruta del Alumbrado de Navidad</h3>
-                    <p><strong>Duración:</strong> 2 horas | <strong>Salida:</strong> Oxford Circus (17:30h)</p>
-                    <p style="margin-top: 0.5rem;">Paseo mágico bajo los ángeles de Regent Street, Carnaby Street, Covent Garden y los escaparates navideños más espectaculares de Londres.</p>
-                    <p class="precio">26 £ / persona</p>
-                    <a href="contacto.html" class="btn">Reservar plaza</a>
+            <article class="tarjeta-tour">
+                <img src="img/big-ben.jpg" alt="Londres Imprescindible">
+                <div class="info-tour">
+                    <h3>Londres Imprescindible</h3>
+                    <p>Big Ben, Westminster, Trafalgar Square y Buckingham Palace en un solo recorrido.</p>
+                    <a href="contacto.html" class="btn-pequeno">Reservar</a>
                 </div>
             </article>
 
-            <!-- Tour 7: Ruta de Shopping y Mercadillos (Foto local de Harrods) -->
-            <article class="tarjeta">
-                <img src="img/Gemini_Generated_Image_35df88e39c294221%20(1).jpeg" alt="Harrods Londres Ruta de Shopping y Mercadillos">
-                <div class="tarjeta-contenido">
-                    <span style="background: #c8102e; color: #fff; padding: 3px 10px; border-radius: 4px; font-size: 0.8rem; font-weight: bold;">🔥 OFERTA LANZAMIENTO</span>
-                    <h3 style="margin-top: 0.5rem;">7. Ruta de Shopping y Mercadillos</h3>
-                    <p><strong>Duración:</strong> 3 horas | <strong>Salida:</strong> Knightsbridge / Harrods (11:00h)</p>
-                    <p style="margin-top: 0.5rem;">Desde los grandes almacenes Harrods hasta Portobello Road y Camden Town: guía de compras, antigüedades, moda vintage y tiendas locales.</p>
-                    <p class="precio"><del style="color: #888; font-size: 0.9rem;">25 £</del> 19 £ / persona</p>
-                    <a href="contacto.html" class="btn">Reservar plaza</a>
+            <article class="tarjeta-tour">
+                <img src="img/tower-bridge.jpg" alt="Tower Bridge y Támesis">
+                <div class="info-tour">
+                    <h3>La City y Tower Bridge</h3>
+                    <p>Historia romana, financiera y la impresionante Torre de Londres junto al Támesis.</p>
+                    <a href="contacto.html" class="btn-pequeno">Reservar</a>
                 </div>
             </article>
 
-            <!-- Tour 8: Historia Hispánica en Londres (Elizabeth Tower y bus rojo pasando) -->
-            <article class="tarjeta">
-                <img src="https://images.unsplash.com/photo-1520986606214-8b456906c813?auto=format&fit=crop&w=600&q=80" alt="Elizabeth Tower y autobús rojo de Londres">
-                <div class="tarjeta-contenido">
-                    <h3>8. Huellas de la Historia Hispánica</h3>
-                    <p><strong>Duración:</strong> 2,5 horas | <strong>Salida:</strong> Abadía de Westminster (16:00h)</p>
-                    <p style="margin-top: 0.5rem;">Desde Catalina de Aragón hasta los exiliados liberales en Somers Town. Conoce los escenarios clave de las relaciones entre España e Inglaterra.</p>
-                    <p class="precio">22 £ / persona</p>
-                    <a href="contacto.html" class="btn">Reservar plaza</a>
+            <article class="tarjeta-tour">
+                <img src="img/camden.jpg" alt="Camden Town">
+                <div class="info-tour">
+                    <h3>Camden Town Alternativo</h3>
+                    <p>Mercados, música en directo, arte urbano y el canal más vibrante de la ciudad.</p>
+                    <a href="contacto.html" class="btn-pequeno">Reservar</a>
                 </div>
             </article>
 
-            <!-- Tour 9: Noche de Flamenco y Vinos en el Soho (Foto local soho.jpg) -->
-            <article class="tarjeta">
-                <img src="img/soho.jpg" alt="Piccadilly Circus y entrada al Soho en Londres">
-                <div class="tarjeta-contenido">
-                    <h3>9. Noche de Flamenco y Vinos en el Soho</h3>
-                    <p><strong>Duración:</strong> 3 horas | <strong>Salida:</strong> Piccadilly Circus (19:30h)</p>
-                    <p style="margin-top: 0.5rem;">Ruta nocturna por los tablaos íntimos y vinotecas españolas del West End y el Soho londinense con copa de bienvenida incluida.</p>
-                    <p class="precio">45 £ / persona</p>
-                    <a href="contacto.html" class="btn">Reservar plaza</a>
+            <article class="tarjeta-tour">
+                <img src="img/notting-hill.jpg" alt="Notting Hill">
+                <div class="info-tour">
+                    <h3>Notting Hill y Portobello</h3>
+                    <p>Casas de colores, antigüedades y los rincones más fotogénicos del oeste de Londres.</p>
+                    <a href="contacto.html" class="btn-pequeno">Reservar</a>
                 </div>
             </article>
-
-        </section>
+        </div>
     </main>
 
-    <!-- ========================================================= -->
-    <!-- PIE DE PÁGINA (FOOTER)                                    -->
-    <!-- ========================================================= -->
     <footer>
-        <p>&copy; 2026 Turespaña Tours Londres - Proyecto Académico | Oficina Española de Turismo en Londres</p>
+        <p>&copy; 2026 Turespaña Londres Tours. Todos los derechos reservados.</p>
     </footer>
 
+    <script type="text/javascript">
+    function googleTranslateElementInit() {
+      new google.translate.TranslateElement({
+        pageLanguage: 'es',
+        includedLanguages: 'en,fr,de,it,pt'
+      }, 'google_translate_element');
+    }
+    </script>
+    <script type="text/javascript" src="https://translate.google.com/translate_a/element.js?cb=googleTranslateElementInit"></script>
 </body>
 </html>
