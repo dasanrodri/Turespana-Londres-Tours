@@ -3,10 +3,11 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Turespaña Tours Londres - Datos y Gráficas</title>
+    <title>Estadísticas en Tiempo Real | Turespaña Tours Londres</title>
     <link rel="stylesheet" href="css/estilos.css">
 </head>
 <body>
+
     <header>
         <div class="logo">Turespaña <span>Londres Tours</span></div>
         <nav>
@@ -19,18 +20,20 @@
         </nav>
     </header>
 
-    <main class="contenedor">
-        <h1 class="titulo-seccion">Datos y Gráficas de Nuestros Tours</h1>
-        <p class="subtitulo-seccion">Consulta en tiempo real la popularidad, valoración y datos de los 9 recorridos.</p>
+    <main>
+        <h2 class="titulo-seccion">Demanda y Ventas de Tours</h2>
+        <p style="margin-bottom: 1.5rem;">Esta gráfica está conectada directamente a nuestra base de datos en Google Spreadsheets. Cualquier cambio en las reservas mensuales se refleja automáticamente aquí.</p>
 
-        <section class="tarjeta-info" style="text-align: center; padding: 30px;">
-            <h2>Demanda y Ventas de Tours</h2>
-            <!-- Pega aquí tu <iframe> de Google Sheets -->
+        <section class="caja-grafica" style="text-align: center; overflow-x: auto;">
+            <h3>Reservas Mensuales por Ruta Temática</h3>
+            <br>
+            <iframe width="600" height="371" seamless frameborder="0" scrolling="no" src="https://docs.google.com/spreadsheets/d/e/2PACX-1vSRRm3fdnGbSYJNX8ZeTbFEJqwFXmWOVkZUWc07C74Lca_mwjEknwfJ0xbtk_twNhEhDiOwWkOvek2N/pubchart?oid=89187410&amp;format=interactive"></iframe>
         </section>
     </main>
 
     <footer>
-        <p>&copy; 2026 Turespaña Londres Tours. Todos los derechos reservados.</p>
+        <p>&copy; 2026 Turespaña Tours Londres - Proyecto Académico | Oficina Española de Turismo en Londres</p>
     </footer>
+
 </body>
 </html>
