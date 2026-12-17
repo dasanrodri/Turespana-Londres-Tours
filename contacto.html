@@ -4,7 +4,7 @@
     <!-- Configuración básica, codificación de caracteres y enlace a la hoja de estilos CSS -->
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Reservar Tour y Contacto | Turespaña Tours Londres</title>
+    <title>Estadísticas en Tiempo Real | Turespaña Tours Londres</title>
     <link rel="stylesheet" href="css/estilos.css">
 </head>
 <body>
@@ -18,73 +18,27 @@
             <ul>
                 <li><a href="index.html">Inicio</a></li>
                 <li><a href="tours.html">Nuestros Tours</a></li>
-                <li><a href="estadisticas.html">Datos y Gráficas</a></li>
-                <li><a href="contacto.html" class="activo">Reservar / Contacto</a></li>
+                <li><a href="estadisticas.html" class="activo">Datos y Gráficas</a></li>
+                <li><a href="contacto.html">Reservar / Contacto</a></li>
             </ul>
         </nav>
     </header>
 
     <!-- ========================================================= -->
-    <!-- CONTENIDO PRINCIPAL: FORMULARIO DE RESERVA Y CONTACTO     -->
+    <!-- CONTENIDO PRINCIPAL: ESTADÍSTICAS Y GRÁFICAS EN VIVO      -->
     <!-- ========================================================= -->
     <main>
-        <!-- Título e instrucciones de la página de reservas -->
-        <h2 class="titulo-seccion">Reserva tu Tour o Contáctanos</h2>
-        <p style="margin-bottom: 1.5rem;">Rellena el siguiente formulario para solicitar tu plaza con precio de oferta de lanzamiento o pedir información. Recibirás confirmación directa en tu correo.</p>
+        <h2 class="titulo-seccion">Demanda y Ventas de Tours (Actualización Automática)</h2>
+        <p style="margin-bottom: 1.5rem;">Esta gráfica está conectada directamente a nuestra base de datos en Google Spreadsheets. Cualquier cambio en las reservas mensuales se refleja automáticamente aquí.</p>
 
-        <!-- Contenedor del formulario conectado mediante FormSubmit -->
-        <section class="formulario-caja">
-            <!-- Envío directo de solicitudes al correo electrónico del proyecto -->
-            <form action="https://formsubmit.co/da.sanrodri@alum.uca.es" method="POST">
-                
-                <!-- Campos ocultos de configuración del envío (asunto y filtro antispam) -->
-                <input type="hidden" name="_subject" value="Nueva reserva desde Turespaña Londres Tours">
-                <input type="hidden" name="_captcha" value="false">
+        <!-- Sección de la gráfica incrustada desde Google Sheets -->
+        <section class="caja-grafica" style="text-align: center; overflow-x: auto;">
+            <h3>Reservas Mensuales por Ruta Temática</h3>
+            <br>
+            
+            <!-- Gráfica interactiva conectada a Google Spreadsheets -->
+            <iframe width="600" height="371" seamless frameborder="0" scrolling="no" src="https://docs.google.com/spreadsheets/d/e/2PACX-1vSRRm3fdnGbSYJNX8ZeTbFEJqwFXmWOVkZUWc07C74Lca_mwjEknwfJ0xbtk_twNhEhDiOwWkOvek2N/pubchart?oid=89187410&amp;format=interactive"></iframe>
 
-                <!-- Campo 1: Nombre y apellidos del cliente -->
-                <div class="grupo-form">
-                    <label for="nombre">Nombre completo:</label>
-                    <input type="text" id="nombre" name="Nombre" required placeholder="Ej. Ana García">
-                </div>
-
-                <!-- Campo 2: Correo electrónico de contacto -->
-                <div class="grupo-form">
-                    <label for="email">Tu correo electrónico:</label>
-                    <input type="email" id="email" name="Email" required placeholder="ejemplo@correo.com">
-                </div>
-
-                <!-- Campo 3: Desplegable con las 9 rutas temáticas disponibles -->
-                <div class="grupo-form">
-                    <label for="tour">Selecciona el Tour deseado:</label>
-                    <select id="tour" name="Tour_Seleccionado" required>
-                        <option value="Ruta de Tapas y Comida Española (28 £ - Oferta)">1. Ruta de Tapas y Comida Española (28 £ - Oferta Lanzamiento)</option>
-                        <option value="Ruta de Museos: Maestros Españoles (28 £)">2. Ruta de Museos: Maestros Españoles (28 £)</option>
-                        <option value="El Tour de los Poetas Muertos (24 £)">3. El Tour de los Poetas Muertos (24 £)</option>
-                        <option value="London Paranormal: Cementerios y Misterios (22 £ - Oferta)">4. London Paranormal: Cementerios y Misterios (22 £ - Oferta)</option>
-                        <option value="Ruta de la Época Victoriana (25 £)">5. Ruta de la Época Victoriana (25 £)</option>
-                        <option value="Ruta del Alumbrado de Navidad (26 £)">6. Ruta del Alumbrado de Navidad (26 £)</option>
-                        <option value="Ruta de Shopping y Mercadillos (19 £ - Oferta)">7. Ruta de Shopping y Mercadillos (19 £ - Oferta)</option>
-                        <option value="Huellas de la Historia Hispánica (22 £)">8. Huellas de la Historia Hispánica (22 £)</option>
-                        <option value="Noche de Flamenco y Vinos en el Soho (45 £)">9. Noche de Flamenco y Vinos en el Soho (45 £)</option>
-                        <option value="Consulta general">Otra consulta / Información turística</option>
-                    </select>
-                </div>
-
-                <!-- Campo 4: Fecha deseada y número de asistentes -->
-                <div class="grupo-form">
-                    <label for="fecha">Fecha preferida y número de personas:</label>
-                    <input type="text" id="fecha" name="Fecha_y_Personas" required placeholder="Ej. 20 de mayo - 2 adultos">
-                </div>
-
-                <!-- Campo 5: Observaciones adicionales o alergias -->
-                <div class="grupo-form">
-                    <label for="mensaje">Comentarios o necesidades especiales:</label>
-                    <textarea id="mensaje" name="Mensaje" rows="4" placeholder="Alergias alimentarias, idioma preferido, dudas..."></textarea>
-                </div>
-
-                <!-- Botón de envío del formulario -->
-                <button type="submit" class="btn" style="width: 100%;">Enviar Solicitud de Reserva</button>
-            </form>
         </section>
     </main>
 
