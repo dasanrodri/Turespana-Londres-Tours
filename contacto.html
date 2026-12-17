@@ -1,12 +1,17 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
+    <!-- Configuración básica, codificación de caracteres y enlace a la hoja de estilos CSS -->
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Turespaña Tours Londres - Reservar / Contacto</title>
+    <title>Reservar Tour y Contacto | Turespaña Tours Londres</title>
     <link rel="stylesheet" href="css/estilos.css">
 </head>
 <body>
+
+    <!-- ========================================================= -->
+    <!-- CABECERA Y MENÚ DE NAVEGACIÓN PRINCIPAL                   -->
+    <!-- ========================================================= -->
     <header>
         <div class="logo">Turespaña <span>Londres Tours</span></div>
         <nav>
@@ -16,56 +21,79 @@
                 <li><a href="estadisticas.html">Datos y Gráficas</a></li>
                 <li><a href="contacto.html" class="activo">Reservar / Contacto</a></li>
             </ul>
-            <div id="google_translate_element" style="margin-left: 15px;"></div>
         </nav>
     </header>
 
-    <main class="contenedor">
-        <h1 class="titulo-seccion">Reserva tu Tour o Contáctanos</h1>
-        <p class="subtitulo-seccion">Rellena el formulario y te responderemos en menos de 24 horas.</p>
+    <!-- ========================================================= -->
+    <!-- CONTENIDO PRINCIPAL: FORMULARIO DE RESERVA Y CONTACTO     -->
+    <!-- ========================================================= -->
+    <main>
+        <!-- Título e instrucciones de la página de reservas -->
+        <h2 class="titulo-seccion">Reserva tu Tour o Contáctanos</h2>
+        <p style="margin-bottom: 1.5rem;">Rellena el siguiente formulario para solicitar tu plaza con precio de oferta de lanzamiento o pedir información. Recibirás confirmación directa en tu correo.</p>
 
-        <form class="formulario-contacto" action="#" method="POST">
-            <label for="nombre">Nombre completo:</label>
-            <input type="text" id="nombre" name="nombre" required placeholder="Tu nombre">
+        <!-- Contenedor del formulario conectado mediante FormSubmit -->
+        <section class="formulario-caja">
+            <!-- Envío directo de solicitudes al correo electrónico del proyecto -->
+            <form action="https://formsubmit.co/da.sanrodri@alum.uca.es" method="POST">
+                
+                <!-- Campos ocultos de configuración del envío (asunto y filtro antispam) -->
+                <input type="hidden" name="_subject" value="Nueva reserva desde Turespaña Londres Tours">
+                <input type="hidden" name="_captcha" value="false">
 
-            <label for="email">Correo electrónico:</label>
-            <input type="email" id="email" name="email" required placeholder="tu@email.com">
+                <!-- Campo 1: Nombre y apellidos del cliente -->
+                <div class="grupo-form">
+                    <label for="nombre">Nombre completo:</label>
+                    <input type="text" id="nombre" name="Nombre" required placeholder="Ej. Ana García">
+                </div>
 
-            <label for="tour">Selecciona un Tour:</label>
-            <select id="tour" name="tour">
-                <option value="museo">Museo Británico</option>
-                <option value="victoriana">Arquitectura Victoriana</option>
-                <option value="navidad">Navidad en Londres</option>
-                <option value="soho">Soho y Chinatown</option>
-                <option value="harrods">Harrods y Knightsbridge</option>
-                <option value="imprescindible">Londres Imprescindible</option>
-                <option value="tower">La City y Tower Bridge</option>
-                <option value="camden">Camden Town Alternativo</option>
-                <option value="notting">Notting Hill y Portobello</option>
-            </select>
+                <!-- Campo 2: Correo electrónico de contacto -->
+                <div class="grupo-form">
+                    <label for="email">Tu correo electrónico:</label>
+                    <input type="email" id="email" name="Email" required placeholder="ejemplo@correo.com">
+                </div>
 
-            <label for="fecha">Fecha deseada:</label>
-            <input type="date" id="fecha" name="fecha" required>
+                <!-- Campo 3: Desplegable con las 9 rutas temáticas disponibles -->
+                <div class="grupo-form">
+                    <label for="tour">Selecciona el Tour deseado:</label>
+                    <select id="tour" name="Tour_Seleccionado" required>
+                        <option value="Ruta de Tapas y Comida Española (28 £ - Oferta)">1. Ruta de Tapas y Comida Española (28 £ - Oferta Lanzamiento)</option>
+                        <option value="Ruta de Museos: Maestros Españoles (28 £)">2. Ruta de Museos: Maestros Españoles (28 £)</option>
+                        <option value="El Tour de los Poetas Muertos (24 £)">3. El Tour de los Poetas Muertos (24 £)</option>
+                        <option value="London Paranormal: Cementerios y Misterios (22 £ - Oferta)">4. London Paranormal: Cementerios y Misterios (22 £ - Oferta)</option>
+                        <option value="Ruta de la Época Victoriana (25 £)">5. Ruta de la Época Victoriana (25 £)</option>
+                        <option value="Ruta del Alumbrado de Navidad (26 £)">6. Ruta del Alumbrado de Navidad (26 £)</option>
+                        <option value="Ruta de Shopping y Mercadillos (19 £ - Oferta)">7. Ruta de Shopping y Mercadillos (19 £ - Oferta)</option>
+                        <option value="Huellas de la Historia Hispánica (22 £)">8. Huellas de la Historia Hispánica (22 £)</option>
+                        <option value="Noche de Flamenco y Vinos en el Soho (45 £)">9. Noche de Flamenco y Vinos en el Soho (45 £)</option>
+                        <option value="Consulta general">Otra consulta / Información turística</option>
+                    </select>
+                </div>
 
-            <label for="mensaje">Comentarios o número de personas:</label>
-            <textarea id="mensaje" name="mensaje" rows="4" placeholder="Cuéntanos cuántas personas sois o si tienes alguna duda..."></textarea>
+                <!-- Campo 4: Fecha deseada y número de asistentes -->
+                <div class="grupo-form">
+                    <label for="fecha">Fecha preferida y número de personas:</label>
+                    <input type="text" id="fecha" name="Fecha_y_Personas" required placeholder="Ej. 20 de mayo - 2 adultos">
+                </div>
 
-            <button type="submit" class="btn">Enviar Reserva</button>
-        </form>
+                <!-- Campo 5: Observaciones adicionales o alergias -->
+                <div class="grupo-form">
+                    <label for="mensaje">Comentarios o necesidades especiales:</label>
+                    <textarea id="mensaje" name="Mensaje" rows="4" placeholder="Alergias alimentarias, idioma preferido, dudas..."></textarea>
+                </div>
+
+                <!-- Botón de envío del formulario -->
+                <button type="submit" class="btn" style="width: 100%;">Enviar Solicitud de Reserva</button>
+            </form>
+        </section>
     </main>
 
+    <!-- ========================================================= -->
+    <!-- PIE DE PÁGINA (FOOTER)                                    -->
+    <!-- ========================================================= -->
     <footer>
-        <p>&copy; 2026 Turespaña Londres Tours. Todos los derechos reservados.</p>
+        <p>&copy; 2026 Turespaña Tours Londres - Proyecto Académico | Oficina Española de Turismo en Londres</p>
     </footer>
 
-    <script type="text/javascript">
-    function googleTranslateElementInit() {
-      new google.translate.TranslateElement({
-        pageLanguage: 'es',
-        includedLanguages: 'en,fr,de,it,pt'
-      }, 'google_translate_element');
-    }
-    </script>
-    <script type="text/javascript" src="https://translate.google.com/translate_a/element.js?cb=googleTranslateElementInit"></script>
 </body>
 </html>
